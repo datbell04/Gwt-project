@@ -1,0 +1,119 @@
+<ui:UiBinder xmlns:ui="urn:ui:com.google.gwt.uibinder"
+             xmlns:g="urn:import:com.google.gwt.user.client.ui"
+             xmlns:b="urn:import:org.gwtbootstrap3.client.ui">
+
+    <ui:style>
+        .sidebar {
+            background: #fff;
+            width: 320px;
+            min-width: 320px;
+            max-width: 320px;
+            height: 100vh;
+            border-radius: 20px;
+            box-shadow: 0 0 10px #eee;
+            padding: 20px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .logo {
+            margin: 0 auto 30px auto;
+            display: block;
+            width: 180px;
+        }
+
+		.dropdownBtn {
+		    width: 92%;
+		   
+		    margin: 0 4%;
+		    background: linear-gradient(90deg, #ffd6e3 60%, #fff 100%);
+		    color: #d90429;
+		    font-weight: bold;
+		    border-radius: 20px;
+		    padding: 18px 0 18px 0;
+		    border: none;
+		    font-size: 18px;
+		    box-shadow: 0 2px 8px #ffd6e3;
+		    text-align: center;
+		    display: flex;
+		    align-items: center;
+		    justify-content: center;
+		    gap: 0;
+		    text-decoration: none; 
+		    transition: none;
+		    white-space: nowrap;
+		    
+		}
+		
+		.dropdownBtn:before {
+		    display: none; 
+		}
+		
+		.dropdownBtn:hover,
+		.dropdownBtn:focus,
+		.dropdownBtn:active {
+		    background: linear-gradient(90deg, #ffd6e3 60%, #fff 100%);
+		    color: #d90429;
+		    text-decoration: none;
+		}
+        .customDropdownMenu {
+            width: 90% !important;
+            min-width: 0 !important;
+            border-radius: 18px !important;
+            box-shadow: 0 8px 32px rgba(248,7,89,0.08), 0 1.5px 4px #fddde6;
+            border: none !important;
+            padding: 5px 0;
+            margin-left: 5%;
+        }
+
+        .menuItemFirst {
+            padding: 12px 24px;
+            font-size: 15px;
+            font-weight: bold;
+            background: linear-gradient(to right, #f80759, #ff758c);
+            color: white;
+            border-radius: 12px;
+            margin: 12px 10px 10px 10px;
+            transition: background 0.2s;
+        }
+        .menuItemFirst:hover {
+            background: linear-gradient(to right, #ff758c, #f80759);
+            color: #fff;
+        }
+
+        .menuItem {
+            padding: 12px 24px;
+            font-size: 15px;
+            color: #333;
+            border-radius: 8px;
+            margin: 4px 10px;
+            transition: background 0.2s, color 0.2s;
+        }
+        .menuItem:hover {
+            background: #ffe3ed;
+            color: #d90429;
+
+        }
+    </ui:style>
+
+    <g:HTMLPanel styleName="{style.sidebar}">
+        <g:Image url="logo.png" styleName="{style.logo}" />
+
+        <b:DropDown>
+            <b:AnchorButton ui:field="sidebarDropdownButton"
+                            styleName="{style.dropdownBtn}">
+                Danh mục khoá học
+            </b:AnchorButton>
+
+            <b:DropDownMenu ui:field="sidebarDropdownMenu" styleName="{style.customDropdownMenu}">
+			<b:AnchorListItem ui:field="menuItemFirst" styleName="{style.menuItemFirst}">TIẾNG ANH</b:AnchorListItem>
+			<b:AnchorListItem ui:field="literatureMenuItem" styleName="{style.menuItem}">NGỮ VĂN</b:AnchorListItem>
+			<b:AnchorListItem ui:field="menuItemToan" styleName="{style.menuItem}">TOÁN </b:AnchorListItem>
+			<b:AnchorListItem ui:field="menuItemLy" styleName="{style.menuItem}">LÝ</b:AnchorListItem>
+			<b:AnchorListItem ui:field="menuItemHoa" styleName="{style.menuItem}">HOÁ</b:AnchorListItem>
+
+            </b:DropDownMenu>
+        </b:DropDown>
+    </g:HTMLPanel>
+</ui:UiBinder>

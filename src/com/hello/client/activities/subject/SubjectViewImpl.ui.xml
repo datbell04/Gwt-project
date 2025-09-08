@@ -1,0 +1,19 @@
+<ui:UiBinder xmlns:ui="urn:ui:com.google.gwt.uibinder"
+             xmlns:g="urn:import:com.google.gwt.user.client.ui"
+             xmlns:b="urn:import:org.gwtbootstrap3.client.ui">
+
+    <g:HTMLPanel>
+        <b:Container fluid="true">
+            <b:Row>
+                <b:Column size="12">
+                    <g:Label ui:field="subjectHeading" styleName="subjectHeading">MÔN HỌC</g:Label>
+                </b:Column>
+            </b:Row>
+            <b:Row>
+                <b:Column size="12">
+                    <g:FlowPanel ui:field="courseListPanel" styleName="courseGrid " />
+                </b:Column>
+            </b:Row>
+        </b:Container>
+    </g:HTMLPanel>
+</ui:UiBinder>

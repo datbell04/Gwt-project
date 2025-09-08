@@ -1,0 +1,32 @@
+<ui:UiBinder xmlns:ui="urn:ui:com.google.gwt.uibinder"
+             xmlns:g="urn:import:com.google.gwt.user.client.ui"
+             xmlns:b="urn:import:org.gwtbootstrap3.client.ui">
+
+    <g:HTMLPanel>
+        <b:Container fluid="true">
+            <b:Row>
+                <b:Column size="12">
+                    <b:Button ui:field="hamburgerButton" styleName="hamburgerBtn">
+                        &#9776; 
+                    </b:Button>
+                </b:Column>
+            </b:Row>
+            <b:Row>
+                <b:Column size="12">
+                    <g:HTMLPanel ui:field="sidebarOverlay" styleName="sidebar-overlay" />
+                </b:Column>
+            </b:Row>
+            <b:Row>
+                <b:Column size="12">
+                    <g:HTMLPanel styleName="sidebar" ui:field="sidebarPanelRoot">
+                        <g:Image url="logo.png" styleName="logo" ui:field="logo" />
+                        <b:AnchorButton ui:field="categoryButton" styleName="categoryBtn">
+                            Danh sách môn học
+                        </b:AnchorButton>
+                        <g:FlowPanel ui:field="menuContainer" styleName="customDropdownMenu" />
+                    </g:HTMLPanel>
+                </b:Column>
+            </b:Row>
+        </b:Container>
+    </g:HTMLPanel>
+</ui:UiBinder>

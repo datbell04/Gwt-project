@@ -1,0 +1,78 @@
+<ui:UiBinder xmlns:ui="urn:ui:com.google.gwt.uibinder"
+             xmlns:g="urn:import:com.google.gwt.user.client.ui"
+             xmlns:b="urn:import:org.gwtbootstrap3.client.ui">
+
+    <g:HTMLPanel>
+        <b:Container fluid="true">
+            <b:Row>
+                <b:Column size="12" styleName="text-center upload-margin uploadBtn">
+                    <b:Button ui:field="uploadExcelButton" icon="UPLOAD">Upload Excel</b:Button>
+                </b:Column>
+            </b:Row>
+            <b:Row>
+                <b:Column size="12">
+                    <g:HTMLPanel>
+						<table class="table table-bordered excel-header-table" style="margin-bottom:0;">
+						    <thead>
+						        <tr>
+						            <th colspan="30" style="text-align:center; font-size:20px;">
+						                KS - BẢNG THANH TOÁN TIỀN LƯƠNG
+						            </th>
+						        </tr>
+						        <tr>
+						            <th colspan="30" style="text-align:center; font-size:15px;">
+						                Tháng 7 năm 2025
+						            </th>
+						        </tr>
+						        <tr>
+						            <th colspan="30" style="text-align:right;">Đơn vị tính: Đồng Việt Nam</th>
+						        </tr>
+   						        <tr colspan= "30" style= "font-size:13px;">
+						            <th rowspan="2" colspan= "1" style="width: 2.2%; ">STT</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.18%; ">Họ tên</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.15%; ">Chức vụ</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.15%; ">LHD</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.18%; ">LTN</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.15%; ">Lương tháng</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.15%; ">Ngày công trong tháng</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.18%; ">Ngày công thực tế</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.18%; ">Lương thực tế</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.15%; ">Thưởng KPI</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.16%; ">Phụ cấp ăn trưa</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.15%; ">Phụ cấp gửi xe</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.15%; ">Phụ cấp khác</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.2%; ">Ngoài giờ OT</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.15%; ">Khoản khác</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.635%; ">Tổng lương<br/>(ks16)</th>
+						            <th colspan="2" style="text-align:center; width: 1.75%; ">Các khoản trích trừ vào lương</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.15%; ">Thuế TNCN<br/>(ks19)</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.18%; ">Khoản trừ khác</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.15%; ">Lương thực nhận</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.15%; ">Lương CK (Từ TK Cty) (ks22)</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.18%; ">Lương CK (Từ TK cá nhân) (ks23)</th>
+						            <th rowspan="2" colspan= "1" style="width: 3.2%; ">Tài khoản CK (ks24)</th>
+						            <th rowspan="2" colspan= "1" style="width: 4.15%; ">Địa chỉ Email (ks25)</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.15%; ">Ghi chú (ks26)</th>
+						            <th rowspan="2" colspan= "1" style="width: 2.25%; ">Thời gian làm việc (ks27)</th>
+						            <th rowspan="2" colspan= "1" ></th>
+						            <!-- Thêm các cột khác nếu cần -->
+						        </tr>
+						        <tr style="font-size:13px;">
+						            <th style = "width: 2.18%; ">Lương đóng BHXH<br/>(ks17)</th>
+						            <th style = "width: 2.15%; ">Trích BHXH (10.5%)<br/>(ks18)</th>
+						        </tr>
+						    </thead>
+						    <tbody>
+						        <tr>
+						            <td colspan="43" style="padding:0;">
+						                <g:FlexTable ui:field="excelTable" styleName="table table-bordered"/>
+						            </td>
+						        </tr>
+						    </tbody>
+						</table>
+                    </g:HTMLPanel>
+                </b:Column>
+            </b:Row>
+        </b:Container>
+    </g:HTMLPanel>
+</ui:UiBinder>

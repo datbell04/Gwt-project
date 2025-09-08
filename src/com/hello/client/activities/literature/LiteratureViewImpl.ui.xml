@@ -1,0 +1,10 @@
+<ui:UiBinder xmlns:ui="urn:ui:com.google.gwt.uibinder"
+             xmlns:g="urn:import:com.google.gwt.user.client.ui">
+
+    <g:HTMLPanel>
+        <h2 style="font-size:22px;font-weight:700;margin:0 0 18px 0;color:#222; margin-left:30px">
+           NGỮ VĂN 
+        </h2>
+        <g:FlowPanel ui:field="LiteratureListPanel" styleName="literatureCourseGrid" />
+    </g:HTMLPanel>
+</ui:UiBinder>

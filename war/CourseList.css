@@ -1,0 +1,205 @@
+.courseGrid {
+    display: flex;
+    flex-wrap: wrap;
+    background: #f7f8fa;
+    padding: 32px 0 48px 0;
+    background: #fff;
+}
+
+.subjectHeading {
+    font-weight: bold;
+    font-size: 25px;
+    margin-left: 18px;
+
+    color: #222;
+    letter-spacing: 1px;
+    text-align: left;
+}
+
+.courseCard {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 2px 12px rgba(33,150,243,0.10), 0 1.5px 6px rgba(0,0,0,0.04);
+    max-width: 270px;
+    width: 100%;
+    padding: 0 0 0 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid #e0e0e0;
+    transition: 
+        box-shadow 0.28s cubic-bezier(.4,2,.6,1), 
+        transform 0.18s cubic-bezier(.4,2,.6,1), 
+        border-color 0.18s,
+        background 0.18s;
+    margin-bottom: 24px;
+    margin-top: 8px;
+    margin-left: 6%;   
+    
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+
+}
+
+
+.courseCard:hover {
+    box-shadow: 0 12px 36px rgba(33,150,243,0.18), 0 4px 16px rgba(0,0,0,0.10);
+    transform: translateY(-10px) scale(1.045);
+    border-color: #2196f3;
+    background: #e3f2fd;
+}
+
+.courseImg {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px 10px 10px 10px;
+    background: linear-gradient(135deg, #f5f5f5 60%, #e3f2fd 100%);
+    border-bottom: 1px solid #f0f0f0;
+    display: block;
+    transition: filter 0.18s, box-shadow 0.18s;
+    box-shadow: 0 2px 8px rgba(33,150,243,0.07);
+}
+
+.courseCard:hover .courseImg {
+    filter: brightness(1.08) saturate(1.1);
+    box-shadow: 0 6px 18px rgba(33,150,243,0.18);
+}
+
+.courseTitle {
+    font-weight: bold;
+    font-size: 18px;
+    margin: 18px 12px 0 12px;
+    text-align: center;
+    min-height: 48px;
+    color: #222;
+    letter-spacing: 0.2px;
+    transition: color 0.18s, text-shadow 0.18s;
+    word-break: break-word;
+    line-height: 1.3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.courseCard:hover .courseTitle {
+    color: #1976d2;
+    text-shadow: 0 2px 8px rgba(33,150,243,0.10);
+}
+
+.coursePrice {
+    color: #2196f3;
+    font-weight: bold;
+    margin-top: 14px;
+    font-size: 19px;
+    text-align: center;
+    letter-spacing: 0.5px;
+    transition: color 0.18s, text-shadow 0.18s;
+}
+
+.courseCard:hover .coursePrice {
+    color: #1565c0;
+    text-shadow: 0 2px 8px rgba(33,150,243,0.10);
+}
+
+.courseDetail {
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top:40px;
+}
+
+.courseDetail .courseDetailImg {
+    width: 200px !important;
+    height: 120px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    object-fit: cover;
+}
+
+.courseDetail .courseDetailTitle {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #2d3a4b;
+}
+.courseDetail .courseDetailPrice {
+    font-size: 18px;
+    color: #e74c3c;
+    margin-bottom: 8px;
+}
+.courseDetail .courseDetailDesc {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 16px;
+}
+.courseDetail .courseDetailBtn {
+    background: #ff4081;
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.courseDetail .courseDetailBtn:hover {
+    background: #e73370;
+}
+.uploadStudentButton{
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top:40px;
+
+    
+}
+
+.uploadStudentButton:hover{
+	background: #e73370;
+}
+
+
+@media (max-width: 600px) {
+    .courseGrid {
+        flex-direction: wrap;
+        align-items: center;
+        padding: 16px 0 24px 0;
+        margin-top: 18px;
+        margin-left: -20%;
+    }
+    .courseCard {
+        max-width: 60%;
+          
+        margin-bottom: 18px;
+        margin-top: 8px;
+        margin-left: revert;
+        margin-right: 10px;
+    }
+    .courseImg {
+        height: 120px;
+    }
+    .courseTitle {
+        font-size: 14px;
+        margin: 12px 8px 0 8px;
+        min-height: 36px;
+    }
+    .coursePrice {
+        font-size: 16px;
+        margin-top: 10px;
+    }
+    .subjectHeading {
+        font-size: 16px;
+        margin-left: 6px;
+        margin-top:10%;
+       
+    }
+
+}

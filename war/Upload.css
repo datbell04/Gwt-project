@@ -1,0 +1,133 @@
+.uploadBtn{
+	margin-top:40px;
+	margin-bottom:40px;
+	margin-left: 85%;
+	background: #80ffff;
+	padding: 5px;
+	border:1px solid #000;
+	border-radius:10px;
+	max-width: 8%;
+}
+
+.uploadBtn:hover{
+	background: #00ffff;
+}
+.table{
+	max-width: 80% !important;
+	margin-left:auto !important;
+	margin-right:auto !important;
+	margin-bottom: 40px !important;
+	
+}
+.excel-cell {
+    border: 1px solid #eee;
+    padding: 6px 10px;
+    color: #222;
+}
+.excel-table {
+    width: 100%;
+    table-layout: auto;
+}
+.excel-table-wrapper {
+    overflow-x: auto;
+    margin: 20px 0;
+}
+.excel-table {
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    min-width: 1800px;
+    background: #fff;
+    border: 3px solid #ddd  !important;
+}
+.excel-header-top {
+    text-align: center;
+    vertical-align: middle;
+    white-space: normal; 
+    word-wrap: break-word;
+}
+.hidden-cell {
+    display: none;
+}
+.excel-table th, .excel-table td {
+    border: 1px solid #bbb;
+    padding: 6px 8px;
+    text-align: center;
+    vertical-align: middle;
+    min-width: 80px;
+    max-width: 300px;
+    word-break: break-word;
+}
+.excel-header {
+    background: #f2f2f2 !important;
+    font-weight: bold;
+    min-width: 120px;
+    white-space: normal;
+    word-break: break-word;
+    border: 1px solid #bbb;
+}
+.excel-header-big {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    background: #f2f2f2;
+    padding: 12px;
+}
+.excel-cell {
+    background: #fff;
+    color: #222;
+}
+.excel-cell-total {
+    background: #fff8dc;
+    color: #b8860b;
+    font-weight: bold;
+}
+.excel-cell-note {
+    color: red;
+}
+.flexTable, .excel-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto;
+}
+.table-title{
+	width:100%;
+}
+
+td {
+    min-width: 80px;
+    padding: 6px;
+    box-sizing: border-box;
+}
+@media (max-width: 900px) {
+    .uploadBtn {
+        margin-left: 0 !important;
+        max-width: 100% !important;
+        width: 100% !important;
+        display: block;
+    }
+    .table, .excel-table, .flexTable {
+        max-width: 100% !important;
+        min-width: 0 !important;
+        font-size: 12px !important;
+    }
+    .excel-table-wrapper {
+        overflow-x: auto;
+        margin: 10px 0;
+    }
+    .excel-table th, .excel-table td {
+        min-width: 60px;
+        max-width: 120px;
+        padding: 4px 4px;
+        font-size: 12px;
+    }
+    .excel-header-big {
+        font-size: 16px;
+        padding: 8px;
+    }
+}
+
+
+.excel-table-wrapper {
+    overflow-x: auto;
+    
